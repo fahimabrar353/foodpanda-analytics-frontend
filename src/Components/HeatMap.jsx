@@ -1,6 +1,5 @@
 import HeatMap from "@uiw/react-heat-map";
 import Tooltip from "@uiw/react-tooltip";
-import React from "react";
 
 const getColor = (amount) => {
   if (amount === 0) {
@@ -19,12 +18,16 @@ const getColor = (amount) => {
 };
 
 const Heatmap = ({ heatmapData }) => {
+  // Show the 12 months up to the latest order.
+  const startDate = new Date(heatmapData.at(-1)?.date ?? Date.now());
+  startDate.setFullYear(startDate.getFullYear() - 1);
+
   return (
     <div className="largeCard dataCard">
       <HeatMap
         value={heatmapData}
-        width={1000}
-        startDate={new Date("2023/08/01")}
+        width={740}
+        startDate={startDate}
         rectRender={(props, data) => {
           const color = getColor(data.amount || 0);
           return (

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { defaults } from "chart.js/auto";
 import axios from "axios";
 
@@ -7,7 +7,6 @@ import {
   MonthlySpendingsChart,
   OrderedFromRestaurantChart,
   OrderedItemsByDateChart,
-  OrderedItemsChart,
 } from "./Components/Charts";
 import Heatmap from "./Components/HeatMap";
 
@@ -18,17 +17,6 @@ defaults.plugins.title.display = true;
 defaults.plugins.title.align = "start";
 defaults.plugins.title.font.size = 20;
 defaults.plugins.title.color = "black";
-
-const sampleData = [
-  { date: "2024-01-01", count: 1 },
-  { date: "2024-01-02", count: 4 },
-  { date: "2024-01-03", count: 2 },
-  { date: "2024-01-04", count: 1 },
-  { date: "2024-01-05", count: 3 },
-  { date: "2024-01-31", count: 2 },
-  { date: "04-04-2024", count: 4 },
-  { date: "2024-03-02", count: 2 },
-];
 
 function App() {
   const [orderData, setOrderData] = useState([]);
