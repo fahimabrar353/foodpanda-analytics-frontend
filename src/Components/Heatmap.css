@@ -1,0 +1,34 @@
+.color-empty {
+  fill: #ffffff;
+}
+
+.react-calendar-heatmap .color-scale-1 {
+  fill: #9bffdc;
+}
+.react-calendar-heatmap .color-scale-2 {
+  fill: #35ce98;
+}
+.react-calendar-heatmap .color-scale-3 {
+  fill: #24c089;
+}
+.react-calendar-heatmap .color-scale-4 {
+  fill: #03b275;
+}
+.react-calendar-heatmap .color-scale-5 {
+  fill: #ff7f7f;
+}
+.react-calendar-heatmap .color-scale-6 {
+  fill: #ff6666;
+}
+.react-calendar-heatmap .color-scale-7 {
+  fill: #ff4c4c;
+}
+.react-calendar-heatmap .color-scale-8 {
+  fill: #ff3232;
+}
+.react-calendar-heatmap .color-scale-9 {
+  fill: #ff1919;
+}
+.react-calendar-heatmap .color-scale-10 {
+  fill: #ff0000;
+}
